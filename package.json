@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.30.0",
-    "adm-zip": "^0.6.0",
+    "adm-zip": "^0.7.2",
     "fast-xml-parser": "^5.11.2",
     "fzstd": "^0.1.1",
     "jszip": "^3.10.2",
